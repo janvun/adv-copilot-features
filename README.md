@@ -22,6 +22,7 @@ This application provides a complete solution for managing events, ticket types,
 - Discount code system (percentage and fixed amount)
 - Flexible cancellation policies with refund calculations
 - Export attendee data to various formats
+- API rate limiting: 100 requests per minute per client IP; excess requests receive HTTP 429
 - Comprehensive integration tests
 
 ## Getting Started
